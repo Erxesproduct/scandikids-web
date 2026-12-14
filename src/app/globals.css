@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --scandi-canvas: #faf7f2;
+  --scandi-surface: #ffffff;
+  --scandi-oat: #f2ece2;
+  --scandi-pine: #274038;
+  --scandi-pine-dark: #1b2f29;
+  --scandi-sage: #e6efe9;
+  --scandi-clay: #c86d51;
+  --scandi-clay-dark: #ae573d;
+  --scandi-ink: #1e2421;
+  --scandi-muted: #5d6661;
+  --scandi-border: #e5ddd0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--scandi-canvas);
+  color: var(--scandi-ink);
+  font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+.font-display {
+  font-family: var(--font-montserrat), var(--font-inter), system-ui, sans-serif;
+}
+
+.nordic-pattern {
+  background-color: var(--scandi-canvas);
+  background-image:
+    radial-gradient(at 14% 12%, rgba(200, 109, 81, 0.08) 0px, transparent 48%),
+    radial-gradient(at 88% 18%, rgba(39, 64, 56, 0.08) 0px, transparent 52%),
+    radial-gradient(at 52% 94%, rgba(212, 185, 148, 0.14) 0px, transparent 55%);
+}
