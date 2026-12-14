@@ -19,7 +19,7 @@ export default function HomePage() {
     <main>
       {/* Wide Editorial Nordic Hero */}
       <section className="mx-auto max-w-[1560px] px-4 pt-6 pb-8 sm:px-6 lg:px-8 lg:pt-8">
-        <div className="grid items-center gap-8 overflow-hidden rounded-[2rem] border border-[#e6dac9] bg-gradient-to-br from-[#244037] via-[#203931] to-[#172b25] p-6 text-[#faf7f2] shadow-xl sm:p-9 lg:grid-cols-12 lg:p-11">
+        <div className="scandi-hero-surface grid items-center gap-8 overflow-hidden rounded-[2rem] border border-[#2f5246] p-6 text-[#faf7f2] shadow-xl sm:p-9 lg:grid-cols-12 lg:p-11">
           <div className="space-y-5 lg:col-span-6">
             <span className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-xs font-semibold tracking-wide text-[#f4d6be]">
               <Leaf className="h-3.5 w-3.5" />

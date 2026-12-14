@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --scandi-canvas: #fdf8f0;
+  --scandi-canvas: #f4ece0;
   --scandi-surface: #ffffff;
-  --scandi-oat: #f4ebe0;
+  --scandi-oat: #ebe0d0;
   --scandi-pine: #244037;
   --scandi-pine-dark: #192e27;
-  --scandi-sage: #e4f0e9;
+  --scandi-sage: #dfeee5;
   --scandi-clay: #d16847;
   --scandi-clay-dark: #b65234;
   --scandi-ink: #1c2320;
   --scandi-muted: #58635e;
-  --scandi-border: #e6dac9;
+  --scandi-border: #dfd1bd;
 }
 
 html {
@@ -34,14 +34,26 @@ h4,
 }
 
 .nordic-pattern {
-  background-color: #fdf8f0;
+  background-color: #f4ece0;
   background-image:
-    radial-gradient(circle at 8% 6%, rgba(244, 179, 134, 0.28) 0%, transparent 42%),
-    radial-gradient(circle at 92% 10%, rgba(122, 184, 162, 0.24) 0%, transparent 44%),
-    radial-gradient(circle at 82% 56%, rgba(235, 198, 134, 0.22) 0%, transparent 45%),
-    radial-gradient(circle at 14% 78%, rgba(154, 196, 178, 0.22) 0%, transparent 48%),
-    linear-gradient(180deg, #fffaf2 0%, #f8efe4 48%, #f3f6f1 100%);
+    radial-gradient(960px circle at 4% 4%, rgba(224, 122, 82, 0.24), transparent 52%),
+    radial-gradient(880px circle at 96% 12%, rgba(74, 152, 126, 0.22), transparent 50%),
+    radial-gradient(760px circle at 88% 62%, rgba(235, 184, 102, 0.24), transparent 50%),
+    radial-gradient(820px circle at 10% 84%, rgba(86, 148, 125, 0.2), transparent 52%),
+    radial-gradient(rgba(36, 64, 55, 0.09) 1.15px, transparent 1.15px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 24px 24px;
   background-attachment: fixed;
+}
+
+.scandi-hero-surface {
+  background-color: #192e27;
+  background-image:
+    radial-gradient(560px circle at 8% 12%, rgba(209, 104, 71, 0.34), transparent 58%),
+    radial-gradient(520px circle at 92% 88%, rgba(126, 196, 168, 0.22), transparent 55%),
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(135deg, #172b25 0%, #223d34 52%, #29493f 100%);
+  background-size: 100% 100%, 100% 100%, 34px 34px, 34px 34px, 100% 100%;
 }
 
 .no-scrollbar::-webkit-scrollbar {

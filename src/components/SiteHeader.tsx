@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { Menu, Phone, ShoppingBag, Sparkles, X } from 'lucide-react';
+import { Menu, ShoppingBag, Sparkles, X } from 'lucide-react';
 import { useState } from 'react';
 import { BRAND } from '@/data/brand';
 import { useStore } from '@/context/StoreContext';
@@ -33,14 +33,9 @@ export function SiteHeader() {
             alt={BRAND.name}
             className="h-10 w-10 rounded-full border border-[#e6dac9] object-cover shadow-xs"
           />
-          <div>
-            <span className="font-display block text-lg font-bold tracking-tight text-[#244037]">
-              {BRAND.name}
-            </span>
-            <span className="block text-[10px] font-semibold tracking-widest text-[#68736d] uppercase">
-              Wheat · Mikk-Line · Fabelab
-            </span>
-          </div>
+          <span className="font-display text-lg font-bold tracking-tight text-[#244037]">
+            {BRAND.name}
+          </span>
         </Link>
 
         <nav className="hidden items-center gap-1 xl:flex">
@@ -73,14 +68,6 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex shrink-0 items-center gap-2.5">
-          <a
-            href={BRAND.phoneHref}
-            className="hidden items-center gap-1.5 rounded-full border border-[#e6dac9] bg-white px-3.5 py-2 text-xs font-semibold text-[#244037] transition hover:border-[#244037] md:inline-flex"
-          >
-            <Phone className="h-3.5 w-3.5 text-[#d16847]" />
-            {BRAND.phone}
-          </a>
-
           <button
             type="button"
             onClick={() => setCartOpen(true)}
