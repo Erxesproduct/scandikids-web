@@ -1,6 +1,11 @@
 import type { Metadata } from 'next';
 import { Inter, Montserrat } from 'next/font/google';
 import './globals.css';
+import { StoreProvider } from '@/context/StoreContext';
+import { SiteHeader } from '@/components/SiteHeader';
+import { SiteFooter } from '@/components/SiteFooter';
+import { ProductModal } from '@/components/ProductModal';
+import { CartCheckoutDrawer } from '@/components/CartCheckoutDrawer';
 
 const inter = Inter({
   subsets: ['latin', 'cyrillic', 'cyrillic-ext'],
@@ -32,7 +37,13 @@ export default function RootLayout({
   return (
     <html lang="mn" className={`${inter.variable} ${montserrat.variable}`}>
       <body className="min-h-screen nordic-pattern text-[#1e2421] antialiased">
-        {children}
+        <StoreProvider>
+          <SiteHeader />
+          {children}
+          <SiteFooter />
+          <ProductModal />
+          <CartCheckoutDrawer />
+        </StoreProvider>
       </body>
     </html>
   );

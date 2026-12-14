@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --scandi-canvas: #faf7f2;
+  --scandi-canvas: #f4ece0;
   --scandi-surface: #ffffff;
-  --scandi-oat: #f2ece2;
-  --scandi-pine: #274038;
-  --scandi-pine-dark: #1b2f29;
-  --scandi-sage: #e6efe9;
-  --scandi-clay: #c86d51;
-  --scandi-clay-dark: #ae573d;
-  --scandi-ink: #1e2421;
-  --scandi-muted: #5d6661;
-  --scandi-border: #e5ddd0;
+  --scandi-oat: #ebe0d0;
+  --scandi-pine: #244037;
+  --scandi-pine-dark: #192e27;
+  --scandi-sage: #dfeee5;
+  --scandi-clay: #d16847;
+  --scandi-clay-dark: #b65234;
+  --scandi-ink: #1c2320;
+  --scandi-muted: #58635e;
+  --scandi-border: #dfd1bd;
 }
 
 html {
@@ -34,9 +34,33 @@ h4,
 }
 
 .nordic-pattern {
-  background-color: var(--scandi-canvas);
+  background-color: #f4ece0;
   background-image:
-    radial-gradient(at 14% 12%, rgba(200, 109, 81, 0.08) 0px, transparent 48%),
-    radial-gradient(at 88% 18%, rgba(39, 64, 56, 0.08) 0px, transparent 52%),
-    radial-gradient(at 52% 94%, rgba(212, 185, 148, 0.14) 0px, transparent 55%);
+    radial-gradient(960px circle at 4% 4%, rgba(224, 122, 82, 0.24), transparent 52%),
+    radial-gradient(880px circle at 96% 12%, rgba(74, 152, 126, 0.22), transparent 50%),
+    radial-gradient(760px circle at 88% 62%, rgba(235, 184, 102, 0.24), transparent 50%),
+    radial-gradient(820px circle at 10% 84%, rgba(86, 148, 125, 0.2), transparent 52%),
+    radial-gradient(rgba(36, 64, 55, 0.09) 1.15px, transparent 1.15px);
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 100%, 24px 24px;
+  background-attachment: fixed;
+}
+
+.scandi-hero-surface {
+  background-color: #192e27;
+  background-image:
+    radial-gradient(560px circle at 8% 12%, rgba(209, 104, 71, 0.34), transparent 58%),
+    radial-gradient(520px circle at 92% 88%, rgba(126, 196, 168, 0.22), transparent 55%),
+    linear-gradient(rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(135deg, #172b25 0%, #223d34 52%, #29493f 100%);
+  background-size: 100% 100%, 100% 100%, 34px 34px, 34px 34px, 100% 100%;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
