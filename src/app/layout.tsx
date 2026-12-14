@@ -5,6 +5,7 @@ import { StoreProvider } from '@/context/StoreContext';
 import { SiteHeader } from '@/components/SiteHeader';
 import { SiteFooter } from '@/components/SiteFooter';
 import { ProductModal } from '@/components/ProductModal';
+import { CartCheckoutDrawer } from '@/components/CartCheckoutDrawer';
 
 const inter = Inter({
   subsets: ['latin', 'cyrillic', 'cyrillic-ext'],
@@ -41,6 +42,7 @@ export default function RootLayout({
           {children}
           <SiteFooter />
           <ProductModal />
+          <CartCheckoutDrawer />
         </StoreProvider>
       </body>
     </html>
