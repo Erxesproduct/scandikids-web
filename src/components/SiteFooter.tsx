@@ -6,7 +6,7 @@ import { CATEGORIES } from '@/data/catalog';
 export function SiteFooter() {
   return (
     <footer className="mt-20 border-t border-[#e5ddd0] bg-[#1e2f29] text-[#e8e3da]">
-      <div className="mx-auto grid max-w-7xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4">
+      <div className="mx-auto grid max-w-[1560px] gap-10 px-4 py-14 sm:px-6 md:grid-cols-2 lg:grid-cols-4 lg:px-8">
         <div className="space-y-4">
           <div className="flex items-center gap-3">
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -99,7 +99,7 @@ export function SiteFooter() {
       </div>
 
       <div className="border-t border-white/10">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-2 px-4 py-5 text-xs text-[#9cb0a7] sm:flex-row sm:px-6">
+        <div className="mx-auto flex max-w-[1560px] flex-col items-center justify-between gap-2 px-4 py-5 text-xs text-[#9cb0a7] sm:flex-row sm:px-6 lg:px-8">
           <p>© {new Date().getFullYear()} Scandi Kids Mongolia. Бүх эрх хуулиар хамгаалагдсан.</p>
           <p>erxes 3.0 · QPay · eBarimt дэмжигдсэн онлайн дэлгүүр</p>
         </div>

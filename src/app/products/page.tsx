@@ -1,6 +1,6 @@
 'use client';
 
-import { Suspense, useMemo, useState } from 'react';
+import { Suspense, useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'next/navigation';
 import { Search, SlidersHorizontal } from 'lucide-react';
 import { CATEGORIES, PRODUCTS } from '@/data/catalog';
@@ -16,6 +16,11 @@ function ProductsCatalogView() {
   const [onlySale, setOnlySale] = useState(initialSale);
   const [query, setQuery] = useState('');
   const [sortBy, setSortBy] = useState<'featured' | 'price-asc' | 'price-desc'>('featured');
+
+  useEffect(() => {
+    setSelectedCategory(searchParams.get('category') || 'all');
+    setOnlySale(searchParams.get('sale') === 'true');
+  }, [searchParams]);
 
   const brands = useMemo(
     () => [...new Set(PRODUCTS.map((p) => p.brand))],
@@ -51,7 +56,7 @@ function ProductsCatalogView() {
   }, [selectedCategory, selectedBrand, onlySale, query, sortBy]);
 
   return (
-    <main className="mx-auto max-w-7xl px-4 py-10 sm:px-6">
+    <main className="mx-auto max-w-[1560px] px-4 py-8 sm:px-6 lg:px-8">
       <div className="flex flex-col justify-between gap-4 border-b border-[#e5ddd0] pb-6 md:flex-row md:items-end">
         <div>
           <p className="text-xs font-semibold tracking-wider text-[#c86d51] uppercase">
@@ -155,7 +160,7 @@ function ProductsCatalogView() {
           </p>
         </div>
       ) : (
-        <div className="mt-8 grid grid-cols-2 gap-4 sm:gap-5 md:grid-cols-3 lg:grid-cols-4">
+        <div className="mt-7 grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 xl:grid-cols-5">
           {filtered.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}
@@ -167,7 +172,7 @@ function ProductsCatalogView() {
 
 export default function ProductsPage() {
   return (
-    <Suspense fallback={<div className="mx-auto max-w-7xl px-6 py-16 text-sm">Ачаалж байна...</div>}>
+    <Suspense fallback={<div className="mx-auto max-w-[1560px] px-6 py-16 text-sm">Ачаалж байна...</div>}>
       <ProductsCatalogView />
     </Suspense>
   );

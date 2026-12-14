@@ -1,17 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  --scandi-canvas: #faf7f2;
+  --scandi-canvas: #fdf8f0;
   --scandi-surface: #ffffff;
-  --scandi-oat: #f2ece2;
-  --scandi-pine: #274038;
-  --scandi-pine-dark: #1b2f29;
-  --scandi-sage: #e6efe9;
-  --scandi-clay: #c86d51;
-  --scandi-clay-dark: #ae573d;
-  --scandi-ink: #1e2421;
-  --scandi-muted: #5d6661;
-  --scandi-border: #e5ddd0;
+  --scandi-oat: #f4ebe0;
+  --scandi-pine: #244037;
+  --scandi-pine-dark: #192e27;
+  --scandi-sage: #e4f0e9;
+  --scandi-clay: #d16847;
+  --scandi-clay-dark: #b65234;
+  --scandi-ink: #1c2320;
+  --scandi-muted: #58635e;
+  --scandi-border: #e6dac9;
 }
 
 html {
@@ -34,9 +34,21 @@ h4,
 }
 
 .nordic-pattern {
-  background-color: var(--scandi-canvas);
+  background-color: #fdf8f0;
   background-image:
-    radial-gradient(at 14% 12%, rgba(200, 109, 81, 0.08) 0px, transparent 48%),
-    radial-gradient(at 88% 18%, rgba(39, 64, 56, 0.08) 0px, transparent 52%),
-    radial-gradient(at 52% 94%, rgba(212, 185, 148, 0.14) 0px, transparent 55%);
+    radial-gradient(circle at 8% 6%, rgba(244, 179, 134, 0.28) 0%, transparent 42%),
+    radial-gradient(circle at 92% 10%, rgba(122, 184, 162, 0.24) 0%, transparent 44%),
+    radial-gradient(circle at 82% 56%, rgba(235, 198, 134, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 14% 78%, rgba(154, 196, 178, 0.22) 0%, transparent 48%),
+    linear-gradient(180deg, #fffaf2 0%, #f8efe4 48%, #f3f6f1 100%);
+  background-attachment: fixed;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
